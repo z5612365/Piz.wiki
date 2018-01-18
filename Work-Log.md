@@ -14,7 +14,8 @@ apt-get install postgresql-9.6
 `
 
 ## Psycopg
-[http://initd.org/psycopg/download/]
+http://initd.org/psycopg/download/
+
 `mkvirtualenv myenv --python=python3.5`
 
 `pip3.5 install psycopg2`
