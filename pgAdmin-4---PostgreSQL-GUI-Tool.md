@@ -1,0 +1,33 @@
+
+## Setting
+
+`virtualenv pgadmin4`
+
+`cd pgadmin4`
+
+`source bin/activate`
+
+`pip3.5 install https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v2.1/pip/pgadmin4-2.1-py2.py3-none-any.whl`
+
+`gedit lib/python3.5/site-packages/pgadmin4/config_local.py`
+add this stuff
+
+```
+import os
+DATA_DIR = os.path.realpath(os.path.expanduser(u'~/.pgadmin/'))
+LOG_FILE = os.path.join(DATA_DIR, 'pgadmin4.log')
+SQLITE_PATH = os.path.join(DATA_DIR, 'pgadmin4.db')
+SESSION_DB_PATH = os.path.join(DATA_DIR, 'sessions')
+STORAGE_DIR = os.path.join(DATA_DIR, 'storage')
+SERVER_MODE = False
+```
+## Run
+
+
+cd lib/python3.5/site-packages/pgadmin4/
+python3.5 pgAdmin4.py
+
+
+
+
+
