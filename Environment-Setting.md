@@ -15,6 +15,7 @@ apt-get install postgresql-9.6
 
 ## Psycopg
 (Python Connect PostgreSQL Tool)
+
 http://initd.org/psycopg/download/
 
 `mkvirtualenv myenv --python=python3.5`
