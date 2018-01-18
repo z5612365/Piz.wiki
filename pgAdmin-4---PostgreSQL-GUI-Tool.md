@@ -21,11 +21,13 @@ SESSION_DB_PATH = os.path.join(DATA_DIR, 'sessions')
 STORAGE_DIR = os.path.join(DATA_DIR, 'storage')
 SERVER_MODE = False
 ```
+
 ## Run
 
 
-cd lib/python3.5/site-packages/pgadmin4/
-python3.5 pgAdmin4.py
+`cd lib/python3.5/site-packages/pgadmin4/`
+
+`python3.5 pgAdmin4.py`
 
 
 
