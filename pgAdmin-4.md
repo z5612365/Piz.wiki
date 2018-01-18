@@ -1,7 +1,7 @@
 
 (PostgreSQL GUI Tool)
 
-## Installation
+## Install
 
 `virtualenv pgadmin4`
 
