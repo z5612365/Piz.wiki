@@ -1,4 +1,6 @@
 
+(PostgreSQL GUI Tool)
+
 ## Setting
 
 `virtualenv pgadmin4`
@@ -31,7 +33,7 @@ SERVER_MODE = False
 
 `python3.5 pgAdmin4.py`
 
-
+Navigate to http://127.0.0.1:5050 in your browser.
 
 
 
